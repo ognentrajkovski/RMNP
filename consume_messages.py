@@ -2,7 +2,7 @@ from kafka import KafkaConsumer
 
 # Kafka configuration
 bootstrap_servers = 'localhost:9092'
-topic = 'sensors'
+topic = 'results1'
 # TODO change the name of the topic here (result1 or result2) to verify that Flink produces the wanted results
 
 # Create a Kafka consumer
